@@ -6,11 +6,14 @@ coverage/
 *.log
 .env*
 !.env.example
--e 
 .gradle/
 public/*.zip
 public/*.tar.gz
 
--e *.class
+*.class
 .aistudio/
 
+# Signing material - never commit keys
+*.keystore
+*.jks
+.tools/
